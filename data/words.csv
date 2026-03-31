@@ -1,0 +1,46 @@
+word,definition,subject,level
+addition,The process of adding two or more numbers together,Maths,easy
+subtract,To take one number away from another,Maths,easy
+triangle,A shape with three sides and three angles,Maths,easy
+fraction,A number that represents a part of a whole,Maths,medium
+equation,A mathematical statement showing two expressions are equal,Maths,medium
+integer,A whole number that can be positive negative or zero,Maths,medium
+perimeter,The total distance around the outside of a shape,Maths,hard
+polynomial,An expression with multiple terms involving variables and exponents,Maths,hard
+hypothesis,An assumption or proposed explanation made for further investigation,Maths,hard
+atom,The smallest unit of a chemical element,Science,easy
+energy,The ability to do work or cause change,Science,easy
+gravity,The force that pulls objects towards the centre of the Earth,Science,easy
+photosynthesis,The process by which plants make food using sunlight,Science,medium
+ecosystem,A community of living organisms interacting with their environment,Science,medium
+molecule,Two or more atoms bonded together,Science,medium
+metabolism,The chemical processes that occur in a living organism to maintain life,Science,hard
+chromosome,A thread-like structure in a cell nucleus carrying genetic information,Science,hard
+osmosis,The movement of water through a semi-permeable membrane,Science,hard
+empire,A group of countries ruled by a single monarch or government,History,easy
+revolt,A rebellion or uprising against authority,History,easy
+ancient,Belonging to the very distant past,History,easy
+monarchy,A system of government with a king or queen as head of state,History,medium
+colonialism,The practice of acquiring control over another country,History,medium
+revolution,A sudden major change in a society or government,History,medium
+imperialism,A policy of extending a country's power through diplomacy or military force,History,hard
+renaissance,A period of European cultural artistic and intellectual revival,History,hard
+feudalism,A medieval social system where land is exchanged for military service,History,hard
+abstract,Art that does not represent reality but uses shapes and colours,Art,easy
+canvas,A surface used for painting usually made of cloth,Art,easy
+sketch,A quick rough drawing or painting,Art,easy
+sculpture,A three-dimensional work of art made by shaping material,Art,medium
+perspective,A technique to give the illusion of depth on a flat surface,Art,medium
+portrait,A painting drawing or photograph of a person,Art,medium
+impressionism,A style of art capturing light and movement with loose brushstrokes,Art,hard
+chiaroscuro,The use of strong contrasts between light and dark in artwork,Art,hard
+composition,The arrangement of elements within a work of art,Art,hard
+algorithm,A set of rules or instructions for solving a problem,Computer Science,easy
+binary,A number system using only two digits 0 and 1,Computer Science,easy
+variable,A named storage location in a program that holds a value,Computer Science,easy
+loop,A programming structure that repeats instructions multiple times,Computer Science,medium
+function,A reusable block of code that performs a specific task,Computer Science,medium
+database,An organised collection of structured information or data,Computer Science,medium
+encryption,The process of converting data into a coded format to prevent unauthorised access,Computer Science,hard
+recursion,A function that calls itself to solve smaller instances of a problem,Computer Science,hard
+bandwidth,The maximum amount of data that can be transmitted over a network,Computer Science,hard
